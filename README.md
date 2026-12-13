@@ -134,11 +134,12 @@ Black-Scholes is used as the European-option analytical benchmark.
 
 The application compares the numerical methods using:
 
-$$
+
+```math
 \text{Absolute Difference}
 =
-|V_{\text{Numerical}}-V_{BS}|
-$$
+\left|V_{\text{Numerical}}-V_{\text{BS}}\right|
+```
 
 It also reports Monte Carlo uncertainty and approximate computation times.
 
