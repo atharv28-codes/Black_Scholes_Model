@@ -125,7 +125,7 @@ SE=\frac{s}{\sqrt{M}}
 $$
 
 $$
-95\%\ CI\approx\hat V_0\pm1.96SE
+\text{95\% CI}\approx\hat V_0\pm1.96SE
 $$
 
 ### 6. Model Comparison
@@ -155,13 +155,15 @@ It also reports Monte Carlo uncertainty and approximate computation times.
 
 ## Project Structure
 
+
 ```text
 Black_Scholes_Model/
 │
 ├── app.py
-├── requirements.txt
 ├── README.md
+├── requirements.txt
 ├── .gitignore
+├── .gitattributes
 │
 ├── models/
 │   ├── __init__.py
@@ -176,12 +178,27 @@ Black_Scholes_Model/
 │   └── graphs.py
 │
 ├── graphs/
-│   └── Generated PNG images
+│   ├── 1_price_vs_stock.png
+│   ├── 2_price_vs_volatility.png
+│   ├── 3_price_vs_expiry.png
+│   ├── 4_payoff_and_profit.png
+│   ├── 5_greeks_vs_stock.png
+│   └── 6_price_heatmaps.png
 │
 └── practice/
-    └── Numbered learning and development scripts
-
+    ├── 1_Options_Pricing_Calculator.py
+    ├── 2_Options_Greeks.py
+    ├── 3_Implied_Volatility.py
+    ├── 4_Graphs.py
+    ├── 5_Binomial_Monte_Carlo.py
+    ├── 6_Streamlit_Basics.py
+    ├── 7_Streamlit_Black_Scholes.py
+    ├── 8_Streamlit_Greeks.py
+    ├── 9_Streamlit_Implied_Volatility.py
+    ├── 10_Streamlit_Graphs.py
+    └── 11_Streamlit_Model_Comparison.py
 ```
+
 
 The project follows a modular structure. Mathematical calculations, visualisations and the main application interface are maintained separately.
 
@@ -190,8 +207,8 @@ The project follows a modular structure. Mathematical calculations, visualisatio
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/atharv28-codes/Black_Scholes_Model.git
+cd Black_Scholes_Model
 ```
 
 **2. Install dependencies**
