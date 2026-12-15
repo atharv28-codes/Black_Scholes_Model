@@ -1,6 +1,8 @@
 
 # Black-Scholes Options Analyser
 
+**[Launch Live Dashboard](https://your-app-name.streamlit.app)**
+
 An interactive options pricing and quantitative finance application built using **Python and Streamlit**. The project combines analytical pricing, numerical methods, Monte Carlo simulation and dynamic visualisations in a single dashboard.
 
 ## Features
