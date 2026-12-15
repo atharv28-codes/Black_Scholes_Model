@@ -155,11 +155,11 @@ The application compares the numerical methods using:
 
 
 
+
 $$
-\text{Absolute Difference}
-=
-\left|V_{\text{Numerical}}-V_{\text{BS}}\right|
+\text{Absolute Difference} = \left|V_{\text{Numerical}}-V_{\text{BS}}\right|
 $$
+
 
 
 It also reports Monte Carlo uncertainty and approximate computation times.
