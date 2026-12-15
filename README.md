@@ -26,6 +26,25 @@ The dashboard includes:
 5. Greeks vs Stock Price
 6. Call and Put Price Heatmaps
 
+---
+
+## Dashboard Preview
+
+### Option Pricing
+
+![Option Pricing Dashboard](screenshots/option-pricing.png)
+
+### Option Greeks
+
+![Greeks Dashboard](screenshots/greeks.png)
+
+### Model Comparison
+
+![Model Comparison Dashboard](screenshots/model-comparison.png)
+
+---
+
+
 ## Mathematical Methodology
 
 ### 1. Black-Scholes Model
