@@ -10,12 +10,12 @@ An interactive options pricing and quantitative finance application built using 
 | **Option Pricing** | European Call and Put pricing using Black-Scholes |
 | **Option Greeks** | Calculation of Delta, Gamma, Theta, Vega and Rho |
 | **Implied Volatility** | Numerical calculation using the Bisection Method |
-| **Visualisations** | Six interactive graphs covering option prices, payoffs and Greeks |
+| **Visualisations** | Six Matplotlib charts covering option prices, payoffs and Greeks |
 | **Binomial Tree** | European and American option pricing using the CRR model |
 | **Monte Carlo** | European option pricing through risk-neutral simulation |
 | **Model Comparison** | Comparison of Black-Scholes, Binomial and Monte Carlo results |
 
-### Interactive Visualisations
+### Visualisations
 
 The dashboard includes:
 
@@ -154,11 +154,11 @@ Black-Scholes is used as the European-option analytical benchmark.
 The application compares the numerical methods using:
 
 
-```math
+$$
 \text{Absolute Difference}
 =
 \left|V_{\text{Numerical}}-V_{\text{BS}}\right|
-```
+$$
 
 It also reports Monte Carlo uncertainty and approximate computation times.
 
@@ -171,8 +171,6 @@ It also reports Monte Carlo uncertainty and approximate computation times.
 | NumPy | Numerical calculations and simulations |
 | Matplotlib | Graphs and visualisations |
 | Git & GitHub | Version control and project hosting |
-
-## Project Structure
 
 
 ```text
@@ -196,27 +194,12 @@ Black_Scholes_Model/
 │   ├── __init__.py
 │   └── graphs.py
 │
-├── graphs/
-│   ├── 1_price_vs_stock.png
-│   ├── 2_price_vs_volatility.png
-│   ├── 3_price_vs_expiry.png
-│   ├── 4_payoff_and_profit.png
-│   ├── 5_greeks_vs_stock.png
-│   └── 6_price_heatmaps.png
-│
-└── practice/
-    ├── 1_Options_Pricing_Calculator.py
-    ├── 2_Options_Greeks.py
-    ├── 3_Implied_Volatility.py
-    ├── 4_Graphs.py
-    ├── 5_Binomial_Monte_Carlo.py
-    ├── 6_Streamlit_Basics.py
-    ├── 7_Streamlit_Black_Scholes.py
-    ├── 8_Streamlit_Greeks.py
-    ├── 9_Streamlit_Implied_Volatility.py
-    ├── 10_Streamlit_Graphs.py
-    └── 11_Streamlit_Model_Comparison.py
+└── screenshots/
+    ├── option-pricing.png
+    ├── greeks.png
+    └── model-comparison.png
 ```
+
 
 
 The project follows a modular structure. Mathematical calculations, visualisations and the main application interface are maintained separately.
