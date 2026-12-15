@@ -1,7 +1,7 @@
 
 # Black-Scholes Options Analyser
 
-An interactive options pricing and quantitative finance application built using **Python and Streamlit**. The project combines analytical pricing, numerical methods, Monte Carlo simulation and interactive visualisations in a single dashboard.
+An interactive options pricing and quantitative finance application built using **Python and Streamlit**. The project combines analytical pricing, numerical methods, Monte Carlo simulation and dynamic visualisations in a single dashboard.
 
 ## Features
 
@@ -144,7 +144,7 @@ SE=\frac{s}{\sqrt{M}}
 $$
 
 $$
-\text{95\% CI}\approx\hat V_0\pm1.96SE
+\text{CI}_{95} \approx \hat{V}_0 \pm 1.96\,SE
 $$
 
 ### 6. Model Comparison
@@ -175,6 +175,7 @@ It also reports Monte Carlo uncertainty and approximate computation times.
 | Git & GitHub | Version control and project hosting |
 
 
+## Project Structure
 ```text
 Black_Scholes_Model/
 │
